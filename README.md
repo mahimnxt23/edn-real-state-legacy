@@ -1,4 +1,4 @@
-# Real estate landing page
+# Real estate landing page (legacy)
 
 A one-page website for a real estate agency, from November 2024. It was a team project at EDN, where I worked as an intern. This repo is kept only as a record.
 
